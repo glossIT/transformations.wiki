@@ -27,6 +27,14 @@ Step 4: docker compose restart or docker compose up -d;
 
 The webpage should now be visible.
 
+**!!** For extra security: 
+--> copy the nginx.conf file also in your nginx folder in escriptorium (escriptorium > nginx); and change the DockerFile in the Folder, so that it contains the following lines: 
+
+`FROM nginx:1-26-1-alpine`
+`RUN rm /etc/nginc/conf.d/default.conf`
+`COPY nginx.conf /etc/nginx/conf.d/nginx.conf`
+
+
 ### 2. docker-compose.override.yaml
 
 For container restarting options, as well as container healthchecks, there is a docker-compose.override.yaml [here](https://github.com/glossIT/transformations/tree/main/LanScriptorium_Necessities/DockerFiles)
