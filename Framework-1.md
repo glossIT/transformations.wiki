@@ -10,6 +10,8 @@ Functionalities:
 * Typechange from Textline to Gloss
 * Combination of multiline glosses
 * Progress Check 
+* DSD (Dörtl Snippet Detector) -- Multiaction in Framework (Adds ana attribute, adds dump div, based on ana attribute - xslt transformation; Index Created with snippet highlighted, deletes ana, deletes dump, opens index) 
+
 * Transformation after validation check to get rid of intermediate steps
 
 
