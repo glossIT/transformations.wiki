@@ -1,3 +1,9 @@
+# Workflow: 
+
+- Export from Escriptorium with images (PageXML)
+- Transformation 0 of METS; save File in DATA Repo 
+
+
 # Use Case:
 
 ## Structural Work and Metadata Acquisition: 
